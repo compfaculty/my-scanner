@@ -1,0 +1,47 @@
+# Secrets
+.env
+.env.local
+.env.*.local
+
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Node / web (Phase 8+)
+node_modules/
+web/dist/
+web/.vite/
+
+# Go
+/bin/
+*.exe
+*.test
+*.out
+coverage.out
+coverage.html
+
+# Build artifacts
+/dist/
+/build/
+cmd/api/api
+cmd/worker/worker
+cmd/scanner/scanner
+cmd/migrate/migrate
+cmd/agent/agent
+
+# IDE / OS
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# Logs / temp
+*.log
+tmp/
+temp/
+.cache/
